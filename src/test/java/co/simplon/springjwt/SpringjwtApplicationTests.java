@@ -1,10 +1,10 @@
-package co.simplon.basicauth;
+package co.simplon.springjwt;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class BasicauthApplicationTests {
+class SpringjwtApplicationTests {
 
 	@Test
 	void contextLoads() {

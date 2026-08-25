@@ -1,11 +1,11 @@
-package co.simplon.basicauth.service;
+package co.simplon.springjwt.service;
 
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
-import co.simplon.basicauth.repository.UserRepository;
+import co.simplon.springjwt.repository.UserRepository;
 
 @Service
 public class AuthService implements UserDetailsService {

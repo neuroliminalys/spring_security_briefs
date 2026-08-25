@@ -1,4 +1,4 @@
-package co.simplon.basicauth.controller;
+package co.simplon.springjwt.controller;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -6,8 +6,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import co.simplon.basicauth.entity.UserEntity;
-import co.simplon.basicauth.repository.UserRepository;
+import co.simplon.springjwt.entity.UserEntity;
+import co.simplon.springjwt.repository.UserRepository;
 
 @RestController
 @RequestMapping("auth")

@@ -1,4 +1,4 @@
-package co.simplon.basicauth.entity;
+package co.simplon.springjwt.entity;
 
 import org.springframework.security.core.GrantedAuthority;
 

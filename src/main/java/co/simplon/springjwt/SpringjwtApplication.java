@@ -1,13 +1,13 @@
-package co.simplon.basicauth;
+package co.simplon.springjwt;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class BasicauthApplication {
+public class SpringjwtApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(BasicauthApplication.class, args);
+		SpringApplication.run(SpringjwtApplication.class, args);
 	}
 
 }

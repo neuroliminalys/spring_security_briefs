@@ -1,4 +1,4 @@
-package co.simplon.basicauth.controller;
+package co.simplon.springjwt.controller;
 
 import java.util.List;
 
@@ -11,8 +11,8 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
-import co.simplon.basicauth.entity.TodoEntity;
-import co.simplon.basicauth.repository.TodoRepository;
+import co.simplon.springjwt.entity.TodoEntity;
+import co.simplon.springjwt.repository.TodoRepository;
 
 @RestController
 @RequestMapping("/todos")
