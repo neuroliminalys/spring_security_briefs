@@ -1,13 +1,13 @@
-package co.simplon.spring_security_brief;
+package co.simplon.basicauth;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SpringSecurityBriefApplication {
+public class BasicauthApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SpringSecurityBriefApplication.class, args);
+		SpringApplication.run(BasicauthApplication.class, args);
 	}
 
 }

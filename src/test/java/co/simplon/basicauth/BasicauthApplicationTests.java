@@ -1,10 +1,10 @@
-package co.simplon.spring_security_brief;
+package co.simplon.basicauth;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class SpringSecurityBriefApplicationTests {
+class BasicauthApplicationTests {
 
 	@Test
 	void contextLoads() {
